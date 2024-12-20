@@ -228,5 +228,5 @@ Websites like ConvertIPYNB make the process hassle-free.
 
 Many will attest that converting files has been made easy, given that one can convert RAW and PDF files into JPG among others. It saves people such as photographers, students and the professionals much time and resources in converting their files through gaining mastery over such conversion activities.
 
-For new tools and new trends in file conversion, stay updated with the best tech sites like TechCrunch, CNET, and ZDNet.
+For new tools and new trends in file conversion, stay updated with the best tech sites like [TechCrunch](https://techcrunch.com/), [https://www.cnet.com/](CNET), and [ZDNet](https://www.zdnet.com/).
 
