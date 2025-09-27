@@ -122,6 +122,8 @@ For example, when you have precious images, screenshots, or scanned papers, conv
 
 This is akin to how IP68 devices safeguard your hardware; the right tools safeguard your data.
 
+See also **[Ultimate Guide to Converting RAW to PDF and Other Formats](https://github.com/lucasjack278/lucas_jack/wiki/Ultimate-Guide-to-Converting-RAW-to-PDF-and-Other-Formats)**
+
 Conclusion### 
 
 IP68 is not a catchphrase used for advertising. It is an international ruggedness standard, testing devices to be dust-resistant and capable of water immersion. Smartphones and smartwatches both reap the rewards of IP68, giving consumers peace of mind and enhanced device longevity.
